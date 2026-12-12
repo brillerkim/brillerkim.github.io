@@ -57,7 +57,7 @@ Combining hand-drawn stop-motion animation and ceramic works, EXOYELLOW makes vi
 <br>
 <br>
 Sound. Sangrok Kwon<br>
-Photo. Femke Reijerman / Chloé Terrée<br>
+Photo. Femke Reijerman / Seulha Lee / Chloé Terrée<br>
 <br>
 <br>
 Interview Participants.<br> 
