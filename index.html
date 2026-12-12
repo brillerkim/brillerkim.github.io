@@ -2,11 +2,27 @@
 layout: default
 ---
 
+<style>
+  .vimeo-banner {
+    margin-top: -10px;
+    padding: 0 15px;
+    position: relative;
+    top: -13px;
+  }
+
+  @media screen and (max-width: 767px) {
+    .vimeo-banner {
+      margin-top: 0;
+      top: 0;
+    }
+  }
+</style>
+
 <div class="works">
 
   {% include preview.html %}
 
-  <div style="margin-top: -10px; padding: 0 15px; position: relative; top: -13px;">
+  <div class="vimeo-banner">
     <a href="https://vimeo.com/dugyungkim/performance2026?share=copy" target="_blank" rel="noopener noreferrer">
       <img src="/img/a16/banner_hamepage.jpg"
            style="width: 100%; max-width: 650px; height: auto; display: block;"
