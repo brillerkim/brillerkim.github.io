@@ -3,10 +3,16 @@
 ---
 @charset "utf-8";
 
-
+@font-face {
+  font-family: "Pretendard ExtraLight";
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/static/woff2/Pretendard-ExtraLight.woff2") format("woff2");
+  font-weight: 200;
+  font-display: swap;
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7A3;
+}
 
 // Our variables
-$base-font-family: "Times New Roman", Times, "Iropke Batang", serif;
+$font-family: "Pretendard ExtraLight", "Times New Roman", Times, serif;
 $base-font-size:   16px;
 $small-font-size:  $base-font-size * 0.875;
 $base-line-height: 1.5;
@@ -55,13 +61,13 @@ $on-laptop:        800px;
   background-color: #ffffff;
 }
 .navbar .navbar-nav > li > a {
-  font-family: "Times New Roman", Times, "Iropke Batang", serif;  
+  font-family: "Pretendard ExtraLight", "Times New Roman", Times, serif;  
   font-style: italic;
   font-weight: 400;
   color: #39FF14 !important;
 }
 body {
-  font-family: "Times New Roman", Times, "Iropke Batang", serif;
+  font-family: "Pretendard ExtraLight", "Times New Roman", Times, serif;
   font-style: normal;
 }
 body,
