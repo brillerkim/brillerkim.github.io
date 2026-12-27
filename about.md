@@ -209,7 +209,7 @@ Castlefield gallery), Manchester, UK<br>
 <br>
 <br>
 <br>
-<p class="cv-copyright">Copyright 2027, Dugyung Kim. All Rights Reserved.</p>
+<p class="cv-copyright">Copyright 2026–2027, Dugyung Kim. All rights reserved.</p>
 <br>
 <br>
 <br>
