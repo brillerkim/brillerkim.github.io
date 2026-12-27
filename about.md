@@ -18,7 +18,7 @@ class: cv-page
 <br>
 현재, 그녀는 한국의 잇따른 대형 참사가 한 세대에 남긴 집단적 정동에 주목하고 있다. 짧은 소설을 중심으로 핸드 드로잉 애니메이션과 세라믹, 퍼포먼스를 연결하며, 재난 이후 우리의 일상에 남은 비가시적 감각을 추적하고 있다.<br> 
 <br>
-최근 작업인 《EXOYELLOW》(2026)는 2022년 10·29 참사 현장에 남겨진 애도의 포스트잇과 한국의 20·30대가 공유하는 정서를 연결하고, 이를 통해 애도의 다양한 방식을 질문하며, 재난으로 균열이 생긴 이들의 일상을 이야기한다.<br>
+최근 작업인 EXOYELLOW(2026)는 2022년 10·29 참사 현장에 남겨진 애도의 포스트잇과 한국의 20·30대가 공유하는 정서를 연결하고, 이를 통해 애도의 다양한 방식을 질문하며, 재난으로 균열이 생긴 이들의 일상을 이야기한다.<br>
 <br>
 <br>
 **Dugyung Kim (b.1988) is a researcher and artist who holds a master’s degree in Geo-Design from Design Academy Eindhoven in the Netherlands. She researches collective death resulting from contemporary wars and disasters, and the lives that follow.<br> 
